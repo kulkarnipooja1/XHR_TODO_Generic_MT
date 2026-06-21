@@ -1,0 +1,22 @@
+ 
+ 
+ body{
+    background-color: #1e293b;
+}
+
+.table thead{
+    background-color: #475569;
+	color: white;
+}
+
+.form-control{
+    background-color: #475569;
+    color: white;
+    border: 1px solid #64748b;
+}
+
+.form-control:focus{
+    background-color: #475569;
+    color: white;
+} 
+ 
